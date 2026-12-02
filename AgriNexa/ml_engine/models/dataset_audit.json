@@ -1,0 +1,104 @@
+{
+  "market_prices": {
+    "status": "not_real_ready",
+    "rows": 737392,
+    "columns": [
+      "STATE",
+      "District Name",
+      "Market Name",
+      "Commodity",
+      "Variety",
+      "Grade",
+      "Min_Price",
+      "Max_Price",
+      "Modal_Price",
+      "Price Date"
+    ],
+    "sources": [
+      "UNSPECIFIED"
+    ],
+    "crops": [
+      "Onion",
+      "Potato",
+      "Rice",
+      "Tomato",
+      "Wheat"
+    ],
+    "missing_target_crops": [
+      "Groundnut",
+      "Linseed",
+      "Mustard",
+      "Sesame",
+      "Soybean",
+      "Sunflower"
+    ]
+  },
+  "crop_economics": {
+    "status": "not_real_ready",
+    "rows": 720,
+    "columns": [
+      "year",
+      "state",
+      "crop",
+      "season",
+      "soil_type",
+      "rainfall_mm",
+      "irrigations",
+      "seed_cost_inr_acre",
+      "fertilizer_cost_inr_acre",
+      "labour_cost_inr_acre",
+      "irrigation_cost_inr_acre",
+      "plant_protection_cost_inr_acre",
+      "other_cost_inr_acre",
+      "total_cost_inr_acre",
+      "yield_qtl_acre",
+      "data_source"
+    ],
+    "sources": [
+      "MOCK"
+    ],
+    "crops": [
+      "Groundnut",
+      "Linseed",
+      "Mustard",
+      "Sesame",
+      "Soybean",
+      "Sunflower"
+    ],
+    "missing_target_crops": []
+  },
+  "profit_simulator": {
+    "status": "not_real_ready",
+    "rows": 720,
+    "columns": [
+      "year",
+      "state",
+      "crop",
+      "season",
+      "soil_type",
+      "area_acres",
+      "yield_qtl_acre",
+      "market_price_inr_qtl",
+      "cost_inr_acre",
+      "gross_revenue_inr",
+      "net_profit_inr",
+      "data_source"
+    ],
+    "sources": [
+      "MOCK"
+    ],
+    "crops": [
+      "Groundnut",
+      "Linseed",
+      "Mustard",
+      "Sesame",
+      "Soybean",
+      "Sunflower"
+    ],
+    "missing_target_crops": []
+  },
+  "field_inspection": {
+    "status": "missing",
+    "path": "C:\\Users\\patel\\Downloads\\TelhanSathi-SIH2025-main (1)\\TelhanSathi-SIH2025-main\\ORIGINAL-DUPLICATE-BACKUP\\TelhanSathi\\ml_engine\\data\\leaf_disease"
+  }
+}

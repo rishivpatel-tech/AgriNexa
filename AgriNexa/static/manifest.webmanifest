@@ -1,0 +1,19 @@
+{
+  "name": "AgriNexa – Smart Oilseed Platform",
+  "short_name": "AgriNexa",
+  "description": "Auctions, market intelligence, crop economics, schemes and field monitoring for Indian oilseed farmers.",
+  "lang": "hi-IN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4faf5",
+  "theme_color": "#09331d",
+  "icons": [
+    {
+      "src": "/static/img/agri_logo.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

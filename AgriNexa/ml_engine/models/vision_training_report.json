@@ -1,0 +1,90 @@
+{
+  "classes": [
+    "Groundnut_Tikka_Leaf_Spot",
+    "Healthy_Leaf",
+    "Mustard_Alternaria_Blight",
+    "Sunflower_Alternaria_Blight"
+  ],
+  "validation_accuracy": 0.9195,
+  "validation_macro_f1": 0.9193,
+  "validation_recall_by_class": {
+    "Groundnut_Tikka_Leaf_Spot": 0.88,
+    "Healthy_Leaf": 1.0,
+    "Mustard_Alternaria_Blight": 0.9444,
+    "Sunflower_Alternaria_Blight": 0.8333
+  },
+  "validation_confusion_matrix": [
+    [
+      22,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      26,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      17,
+      1
+    ],
+    [
+      0,
+      3,
+      0,
+      15
+    ]
+  ],
+  "test_accuracy": 0.954,
+  "test_macro_f1": 0.959,
+  "training_images": 406,
+  "validation_images": 87,
+  "test_images": 87,
+  "class_counts_training": {
+    "Groundnut_Tikka_Leaf_Spot": 119,
+    "Healthy_Leaf": 119,
+    "Mustard_Alternaria_Blight": 84,
+    "Sunflower_Alternaria_Blight": 84
+  },
+  "split": "stratified_seed42_70_15_15",
+  "pretrained_imagenet": true,
+  "device": "cpu",
+  "trained_at": "2026-09-10T13:45:17.929785+00:00",
+  "architecture": "mobilenet_v3_small",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.77947,
+      "validation_loss": 1.10835,
+      "validation_accuracy": 0.56322
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.17287,
+      "validation_loss": 0.71045,
+      "validation_accuracy": 0.77011
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10352,
+      "validation_loss": 0.71975,
+      "validation_accuracy": 0.8046
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.08123,
+      "validation_loss": 0.49507,
+      "validation_accuracy": 0.81609
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03354,
+      "validation_loss": 0.24379,
+      "validation_accuracy": 0.91954
+    }
+  ]
+}
